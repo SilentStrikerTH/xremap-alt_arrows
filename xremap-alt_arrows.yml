@@ -1,0 +1,14 @@
+keymap:
+  - name: Alt Arrows
+    remap:
+      Alt-j: Left
+      Alt-l: Right
+      Alt-i: Up
+      Alt-k: Down
+      Alt-u: Home
+      Alt-o: End
+      Alt-SEMICOLON: [End, SEMICOLON]
+      Alt-H: BACKSPACE
+      Alt-SLASH: BACKSLASH
+      Alt-n: ENTER
+      Alt-a: [CONTROL_L-LEFT, CONTROL_L-SHIFT_L-RIGHT]
